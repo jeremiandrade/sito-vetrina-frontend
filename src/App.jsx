@@ -38,210 +38,69 @@ function App() {
             <div className="offcanvas-body">
               <ul className="navbar-nav justify-content-end flex-grow-1 pe-3">
                 <li className="nav-item">
-                  <
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                    a className="nav-link active" aria-current="page" href="#">Donna</a>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">Regali Maison Roma</a>
+                  </li>
+                  < a className="nav-link active" aria-current="page" href="#">Donna</a>
                 </li>
                 <li className="nav-item">
                   <a className="nav-link" href="#">Uomo</a>
                 </li>
-                <li className="nav-item dropdown">
-                  <a
-                    className="nav-link dropdown-toggle"
-                    href="#"
-                    role="button"
-                    data-bs-toggle="dropdown"
-                    aria-expanded="false"
-                  >
-                    Dropdown
-                  </a>
-                  <ul className="dropdown-menu">
-                    <li><a className="dropdown-item" href="#">Action</a></li>
-                    <li><a className="dropdown-item" href="#">Another action</a></li>
-                    <li>
-                      <hr className="dropdown-divider" />
-                    </li>
-                    <li><a className="dropdown-item" href="#">Something else here</a></li>
-                  </ul>
+                <li className="nav-item">
+                  <a className="nav-link" href="#">Novità</a>
                 </li>
+                <li className="nav-item">
+                  <a className="nav-link" href="#">Bambino </a>
+                </li>
+                <li className="nav-item">
+                  <a className="nav-link" href="#">Borse</a>
+                </li>
+                <li className="nav-item">
+                  <a className="nav-link" href="#">Gioielli & Orologi</a>
+                </li>
+                <li className="nav-item">
+                  <a className="nav-link" href="#"><span>Servizi</span></a>
+                </li>
+
+                <div>
+
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">Ricerca Negozio</a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">Effetua il login</a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">I miei Ordini</a>
+                  </li>
+                  <li className="nav-item">
+                    <a className="nav-link" href="#">Assistenza</a>
+                  </li>
+                </div>
               </ul>
-              <form className="d-flex mt-3" role="search">
-                <input
-                  className="form-control me-2"
-                  type="search"
-                  placeholder="Search"
-                  aria-label="Search"
-                />
-                <button className="btn btn-outline-success" type="submit">Search</button>
-              </form>
             </div>
           </div>
         </div>
       </nav>
+      <img src="..." class="img-fluid" alt="..."></img>
+
+
+      <main>
+        <div class="card" style="width: 18rem;">
+          <img src="..." class="card-img-top" alt="..."></img>
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+
+
+
+
+
+
+      </main >
     </>
   )
 }
