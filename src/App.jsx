@@ -97,42 +97,51 @@ function App() {
           <div className="card-body">
             <h5 className="card-title">Card title</h5>
             <p className="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-            <a href="#" className="btn btn-primary">Go somewhere</a>
+
           </div>
         </div>
         <hr />
       </main >
 
 
-      <footer>
-        <div>
-
-          <h5> AGGIORNAMENTI MAISON ROMA </h5>
+      <footer className="container-fluid">
+        <div className="col-12 col-md text-center mt-5">
+          <h6 className=" mb-3">AGGIORNAMENTI MAISON ROMA</h6>
           <p>Ricevi aggiornamenti sulle ultime novità della Maison.</p>
-          <p>Accedi o registrati</p>
-
-          <h5>SERVE AIUTO?</h5>
-          <p>FAQ</p>
-          <p>Consegan e Spedizioni</p>
-          <p>Cambi e Resi</p>
-
-          <h5>INFORMAZIONI AZIENDALI</h5>
-          <p>Maison Roma</p>
-          <p>Lavora con noi</p>
-          <p>Area Legale</p>
-          <p>Accessibilità</p>
-
-          <h5>INFORMATIVA</h5>
-          <p>Politica sui Cookie</p>
-          <p>Impostazioni Cookie</p>
-          <p>Vulnerability Disclosure Policy</p>
-
-          <h5>RESTA CONNESSO</h5>
-          <p>Iscriviti alle newsletter di Maison Roma e scopri le ultime novità, tra cui i pre-lanci in esclusiva online e le nuove collezioni.
-          </p>
+          <a href="#">Accedi o Registrati</a>
         </div>
 
+        <div className="info row" style={{ marginTop: "150px" }}>
+          <div className="col-12 col-md">
+            <h6 className=" mb-3">SERVE AIUTO</h6>
+            <p>FAQ</p>
+            <p>Consegna e Spedizioni</p>
+            <p>Cambi e Resi</p>
+          </div>
 
+          <div className="col-12 col-md">
+            <h6 className="mb-3">INFORMAZIONI AZIENDALI</h6>
+            <p>Maison Roma</p>
+            <p>Lavora con noi</p>
+            <p>Area Legale</p>
+            <p>Accessibilità</p>
+          </div>
+
+          <div className="col-12 col-md">
+            <h6 className="mb-3">INFORMATIVA</h6>
+            <p>Politica sui Cookie</p>
+            <p>Impostazioni Cookie</p>
+            <p>Vulnerability Disclosure Policy</p>
+          </div>
+
+          <div className="col-12 col-md">
+            <h6 className="text-uppercase mb-3">RESTA CONNESSO</h6>
+            <p>
+              Iscriviti alle newsletter di Maison Roma e scopri le ultime novità, tra
+              cui i pre-lanci in esclusiva online e le nuove collezioni.
+            </p>
+          </div>
+        </div>
       </footer>
     </>
   )
