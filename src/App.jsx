@@ -18,7 +18,10 @@ function App() {
           <a href="#"><h4>MAISON ROMA</h4></a>
 
           <a className="navbar-brand" href="#">Contatti</a>
-          <a href="#"><i className="bi bi-heart"></i></a>
+          <a href="#"><i className="bi bi-person"></i></a>
+          <a href="#"><i className="bi bi-search"></i></a>
+          <a href="#"><i className="bi bi-bag"></i></a>
+
 
           <div
             className="offcanvas offcanvas-start"
@@ -38,9 +41,9 @@ function App() {
             <div className="offcanvas-body">
               <ul className="navbar-nav justify-content-end flex-grow-1 pe-3">
                 <li className="nav-item">
-                  <li className="nav-item">
-                    <a className="nav-link" href="#">Regali Maison Roma</a>
-                  </li>
+                  <a className="nav-link" href="#">Regali Maison Roma</a>
+                </li>
+                <li className="nav-item">
                   < a className="nav-link active" aria-current="page" href="#">Donna</a>
                 </li>
                 <li className="nav-item">
@@ -68,6 +71,9 @@ function App() {
                     <a className="nav-link" href="#">Ricerca Negozio</a>
                   </li>
                   <li className="nav-item">
+                    <a className="nav-link" href="#">Preferiti</a>
+                  </li>
+                  <li className="nav-item">
                     <a className="nav-link" href="#">Effetua il login</a>
                   </li>
                   <li className="nav-item">
@@ -82,25 +88,52 @@ function App() {
           </div>
         </div>
       </nav>
-      <img src="..." class="img-fluid" alt="..."></img>
+
 
 
       <main>
-        <div class="card" style="width: 18rem;">
-          <img src="..." class="card-img-top" alt="..."></img>
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-            <a href="#" class="btn btn-primary">Go somewhere</a>
+        <hr />
+        <div className="card" style={{ width: "18rem", marginTop: "80px" }}>
+          <div className="card-body">
+            <h5 className="card-title">Card title</h5>
+            <p className="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+            <a href="#" className="btn btn-primary">Go somewhere</a>
           </div>
+        </div>
+        <hr />
+      </main >
+
+
+      <footer>
+        <div>
+
+          <h5> AGGIORNAMENTI MAISON ROMA </h5>
+          <p>Ricevi aggiornamenti sulle ultime novità della Maison.</p>
+          <p>Accedi o registrati</p>
+
+          <h5>SERVE AIUTO?</h5>
+          <p>FAQ</p>
+          <p>Consegan e Spedizioni</p>
+          <p>Cambi e Resi</p>
+
+          <h5>INFORMAZIONI AZIENDALI</h5>
+          <p>Maison Roma</p>
+          <p>Lavora con noi</p>
+          <p>Area Legale</p>
+          <p>Accessibilità</p>
+
+          <h5>INFORMATIVA</h5>
+          <p>Politica sui Cookie</p>
+          <p>Impostazioni Cookie</p>
+          <p>Vulnerability Disclosure Policy</p>
+
+          <h5>RESTA CONNESSO</h5>
+          <p>Iscriviti alle newsletter di Maison Roma e scopri le ultime novità, tra cui i pre-lanci in esclusiva online e le nuove collezioni.
+          </p>
         </div>
 
 
-
-
-
-
-      </main >
+      </footer>
     </>
   )
 }
