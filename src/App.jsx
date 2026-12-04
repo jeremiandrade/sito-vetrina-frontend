@@ -3,7 +3,7 @@ function App() {
     <>
 
       <nav className="navbar bg-body-tertiary fixed-top">
-        <div className="container-fluid">
+        <div className="container-fluid position-relative mt-3">
           <button
             className="navbar-toggler"
             type="button"
@@ -15,13 +15,14 @@ function App() {
             <span className="navbar-toggler-icon" />
           </button>
 
-          <a href="#"><h4>MAISON ROMA</h4></a>
+          <a href="#" className="title position-absolute start-50 translate-middle-x "><h4>MAISON ROMA</h4></a>
 
-          <a className="navbar-brand" href="#">Contatti</a>
-          <a href="#"><i className="bi bi-person"></i></a>
-          <a href="#"><i className="bi bi-search"></i></a>
-          <a href="#"><i className="bi bi-bag"></i></a>
-
+          <div className=" icons d-flex gap-4 ms-auto" style={{ marginRight: "120px" }}>
+            <a href="#"><i class="bi bi-heart"></i></a>
+            <a href="#"><i className="bi bi-person"></i></a>
+            <a href="#"><i className="bi bi-search"></i></a>
+            <a href="#"><i className="bi bi-bag"></i></a>
+          </div>
 
           <div
             className="offcanvas offcanvas-start"
@@ -94,9 +95,11 @@ function App() {
       <main>
         <hr />
         <div className="card" style={{ width: "18rem", marginTop: "80px" }}>
+          <img src="https://media.gucci.com/style/HEXFBFBFB_South_0_160_640x640/1787736611/839155_FAEOF_9745_001_072_0050_Light.jpg" alt="bag" />
+          <p className="card-text"></p>
           <div className="card-body">
-            <h5 className="card-title">Card title</h5>
-            <p className="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+            <h5 className="card-title"><span>Borsa a tracolla Ophidia misura piccola</span></h5>
+            <span>€ 1.450</span>
 
           </div>
         </div>
@@ -108,36 +111,43 @@ function App() {
         <div className="col-12 col-md text-center mt-5">
           <h6 className=" mb-3">AGGIORNAMENTI MAISON ROMA</h6>
           <p>Ricevi aggiornamenti sulle ultime novità della Maison.</p>
-          <a href="#">Accedi o Registrati</a>
+          <a href="#">Accedi o </a>
+          <a href="#">Registrati</a>
         </div>
 
         <div className="info row" style={{ marginTop: "150px" }}>
           <div className="col-12 col-md">
             <h6 className=" mb-3">SERVE AIUTO</h6>
-            <p>FAQ</p>
-            <p>Consegna e Spedizioni</p>
-            <p>Cambi e Resi</p>
+            <div className="d-flex flex-column gap-2">
+              <a href="#">FAQ</a>
+              <a href="#">Consegna e Spedizioni</a>
+              <a href="#">Cambi e Resi</a>
+            </div>
           </div>
 
           <div className="col-12 col-md">
             <h6 className="mb-3">INFORMAZIONI AZIENDALI</h6>
-            <p>Maison Roma</p>
-            <p>Lavora con noi</p>
-            <p>Area Legale</p>
-            <p>Accessibilità</p>
+            <div className="d-flex flex-column gap-2">
+              <a href="#">Maison Roma</a>
+              <a href="#">Lavora con noi</a>
+              <a href="#">Area Legale</a>
+              <a href="#">Accessibilità</a>
+            </div>
           </div>
 
           <div className="col-12 col-md">
             <h6 className="mb-3">INFORMATIVA</h6>
-            <p>Politica sui Cookie</p>
-            <p>Impostazioni Cookie</p>
-            <p>Vulnerability Disclosure Policy</p>
+            <div className="d-flex flex-column gap-2">
+              <a href="#">Politica sui Cookie</a>
+              <a href="#">Impostazioni Cookie</a>
+              <a href="#">Vulnerability Disclosure Policy</a>
+            </div>
           </div>
 
           <div className="col-12 col-md">
-            <h6 className="text-uppercase mb-3">RESTA CONNESSO</h6>
+            <h6 className="mb-3">RESTA CONNESSO</h6>
             <p>
-              Iscriviti alle newsletter di Maison Roma e scopri le ultime novità, tra
+              Iscriviti alle <a href="#">newsletter</a> di Maison Roma e scopri le ultime novità, tra
               cui i pre-lanci in esclusiva online e le nuove collezioni.
             </p>
           </div>
