@@ -165,7 +165,7 @@ export const products = [
     // ==================== LOUIS VUITTON (21 - 30) ====================
     {
         id: 21,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Borsa Speedy Bandoulière 25 Monogram",
         category: "Borse",
         price: 1750,
@@ -173,7 +173,7 @@ export const products = [
     },
     {
         id: 22,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Borsa Neverfull MM Monogram",
         category: "Borse",
         price: 1650,
@@ -181,7 +181,7 @@ export const products = [
     },
     {
         id: 23,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Borsa Pochette Métis in pelle Empreinte",
         category: "Borse",
         price: 2250,
@@ -189,7 +189,7 @@ export const products = [
     },
     {
         id: 24,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Borsa Keepall Bandoulière 45 Monogram",
         category: "Borse",
         price: 2150,
@@ -197,7 +197,7 @@ export const products = [
     },
     {
         id: 25,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Sneaker LV Trainer in pelle",
         category: "Scarpe",
         price: 1150,
@@ -205,7 +205,7 @@ export const products = [
     },
     {
         id: 26,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Mocassino Major in pelle di vitello",
         category: "Scarpe",
         price: 890,
@@ -213,7 +213,7 @@ export const products = [
     },
     {
         id: 27,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Sneaker Run Away in pelle e tessuto",
         category: "Scarpe",
         price: 920,
@@ -221,7 +221,7 @@ export const products = [
     },
     {
         id: 28,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Portafoglio Multiple Damier Graphite",
         category: "Accessori",
         price: 440,
@@ -229,7 +229,7 @@ export const products = [
     },
     {
         id: 29,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Cintura LV Initiales 40 mm reversibile",
         category: "Accessori",
         price: 490,
@@ -237,7 +237,7 @@ export const products = [
     },
     {
         id: 30,
-        brand: "Louis Vuitton",
+        brand: "LouisVuitton",
         title: "Occhiali da sole LV Clash squadrati",
         category: "Accessori",
         price: 460,
@@ -329,7 +329,7 @@ export const products = [
     // ==================== SAINT LAURENT (41 - 50) ====================
     {
         id: 41,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Borsa a tracolla Lou Camera in pelle matelassé",
         category: "Borse",
         price: 1450,
@@ -337,7 +337,7 @@ export const products = [
     },
     {
         id: 42,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Borsa a spalla Jamie 4.3 in pelle",
         category: "Borse",
         price: 2750,
@@ -345,7 +345,7 @@ export const products = [
     },
     {
         id: 43,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Borsa tote shopping East/West in pelle",
         category: "Borse",
         price: 1190,
@@ -353,7 +353,7 @@ export const products = [
     },
     {
         id: 44,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Borsa a tracolla Sac de Jour piccola",
         category: "Borse",
         price: 2650,
@@ -361,7 +361,7 @@ export const products = [
     },
     {
         id: 45,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Stivaletto Wyatt con zip in pelle",
         category: "Scarpe",
         price: 1090,
@@ -369,7 +369,7 @@ export const products = [
     },
     {
         id: 46,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Mocassino Le Loafer in pelle lucida",
         category: "Scarpe",
         price: 850,
@@ -377,7 +377,7 @@ export const products = [
     },
     {
         id: 47,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Sneaker SL/06 Court Classic in pelle",
         category: "Scarpe",
         price: 595,
@@ -385,7 +385,7 @@ export const products = [
     },
     {
         id: 48,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Portacarte Cassandre in pelle grain de poudre",
         category: "Accessori",
         price: 395,
@@ -393,7 +393,7 @@ export const products = [
     },
     {
         id: 49,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Cintura Cassandre con fibbia in metallo",
         category: "Accessori",
         price: 3200,
@@ -401,7 +401,7 @@ export const products = [
     },
     {
         id: 50,
-        brand: "Saint Laurent",
+        brand: "SaintLaurent",
         title: "Occhiali da sole SL M119 Blaze",
         category: "Accessori",
         price: 750,
