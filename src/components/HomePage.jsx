@@ -1,4 +1,5 @@
 import { products } from "./products";
+import { NavLink } from "react-router-dom";
 export default function HomePage() {
     return (
         <>
@@ -9,17 +10,19 @@ export default function HomePage() {
                     {
                         products.map((product) => (
                             <div key={product.id} className="col-6 col-md-4 col-lg-3">
-                                <div className="card h-100">
-                                    <img src={product.image}
-                                        alt={product.title}
-                                        className=" img p-3 bg-white"
-                                    />
-                                    <div className="card-body p-3">
-                                        <h5><span>{product.title}</span></h5>
-                                        <p ><span>{product.price}€</span></p>
+                                <NavLink to={`/product/${product.id}`}>
+                                    <div className="card h-100">
+                                        <img src={product.image}
+                                            alt={product.title}
+                                            className=" img p-3 bg-white"
+                                        />
+                                        <div className="card-body p-3">
+                                            <h5><span>{product.title}</span></h5>
+                                            <p ><span>{product.price}€</span></p>
 
+                                        </div>
                                     </div>
-                                </div>
+                                </NavLink>
                             </div>
                         ))}
                 </div>

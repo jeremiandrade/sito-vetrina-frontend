@@ -7,6 +7,7 @@ import YslProducts from "./components/YslProducts";
 import DiorProducts from "./components/DiorProducts"
 import HeaderPage from "./components/HeaderPage";
 import FooterPage from "./components/FooterPage";
+import SingleProduct from "./components/SingleProduct";
 function App() {
   return (
     <>
@@ -27,6 +28,7 @@ function App() {
             <Route path="/louisVuitton" element={<LvProducts />} />
             <Route path="/ysl" element={<YslProducts />} />
             <Route path="/dior" element={<DiorProducts />} />
+            <Route path="/product/:id" element={<SingleProduct />} />
           </Route>
         </Routes>
       </BrowserRouter>
