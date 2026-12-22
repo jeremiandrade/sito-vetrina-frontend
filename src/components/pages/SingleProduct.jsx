@@ -24,6 +24,14 @@ export default function SingleProduct() {
             </div>
         )
     }
+    //crea un nuovo array tenendo solo gli elementi dove entrambe le condizioni sono vere
+    const midProduct = products.filter((product) => product.brand === productDetail.brand && product.id !== productDetail.id).slice(0, 10)
+
+    // 5 prodotti superiori
+    const upProduct = midProduct.slice(0, 5)
+
+    // 5 prodotti inferiori
+    const underProduct = midProduct.slice(5, 10)
 
 
 
@@ -100,16 +108,29 @@ export default function SingleProduct() {
                                 <div className="accordion-body">Ogni articolo viene verificato prima della spedizione e consegnato con la sua confezione protettiva e dustbag originale (quando prevista dal brand), accuratamente imballato per il trasporto.</div>
                             </div>
                         </div>
-
                     </div>
 
+                </div>
+            </div>
 
 
+            {midProduct.length > 0 ? (
+                <div className="container">
+                    <hr className=" border border-dark mt-4" />
+                    <h5 className="title mt-4">
+                        <small>
+                            <strong>POTREBBE PIACERTI ANCHE</strong>
+                        </small>
+                    </h5>
 
 
                 </div>
+            ) : null}
 
-            </div>
+
+
+
+
 
 
         </>
