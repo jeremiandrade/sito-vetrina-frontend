@@ -1,14 +1,14 @@
-import { products } from "./products"
-export default function FendiProducts() {
-    //Filtra l'array dei prodotti tenendo solo quelli del brand Fendi (ignorando maiuscole e spazi)
-    const fendiProducts = products.filter(
-        (fendi) => fendi.brand.toLowerCase().trim() === "fendi")
+import { products } from "../products"
+export default function LvProducts() {
+    //Filtra l'array dei prodotti tenendo solo quelli del brand Louis Vuitton (ignorando maiuscole e spazi)
+    const louisVuittonProducts = products.filter(
+        (LouisVuitton) => LouisVuitton.brand.toLowerCase().trim() === "louisvuitton")
     return (
         <>
             <main className="container mb-5" style={{ marginTop: "80px" }}>
                 <div className="row g-5">
                     {
-                        fendiProducts.map((product) => (
+                        louisVuittonProducts.map((product) => (
                             <div key={product.id} className="col-6 col-md-4 col-lg-3">
                                 <div className="card h-100">
                                     <img src={product.image}

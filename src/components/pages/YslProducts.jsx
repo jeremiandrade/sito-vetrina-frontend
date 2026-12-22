@@ -1,4 +1,4 @@
-import { products } from "./products"
+import { products } from "../products"
 export default function YslProducts() {
     //Filtra l'array dei prodotti tenendo solo quelli del brand Ysl (ignorando maiuscole e spazi)
     const yslProducts = products.filter(

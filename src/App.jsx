@@ -1,13 +1,13 @@
 import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
 import HomePage from "./components/HomePage";
-import GucciProducts from "./components/GucciProducts";
-import FendiProducts from "./components/FendiProducts";
-import LvProducts from "./components/LvProducts";
-import YslProducts from "./components/YslProducts";
-import DiorProducts from "./components/DiorProducts"
+import GucciProducts from "./components/pages/GucciProducts";
+import FendiProducts from "./components/pages/FendiProducts";
+import LvProducts from "./components/pages/LvProducts";
+import YslProducts from "./components/pages/YslProducts";
+import DiorProducts from "./components/pages/DiorProducts"
 import HeaderPage from "./components/HeaderPage";
 import FooterPage from "./components/FooterPage";
-import SingleProduct from "./components/SingleProduct";
+import SingleProduct from "./components/pages/SingleProduct";
 function App() {
   return (
     <>
@@ -17,7 +17,9 @@ function App() {
             element={
               <>
                 <HeaderPage />
-                <Outlet />
+                <main style={{ paddingTop: "100px" }}>
+                  <Outlet />
+                </main>
                 <FooterPage />
               </>
             }

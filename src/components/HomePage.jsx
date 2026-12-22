@@ -10,7 +10,7 @@ export default function HomePage() {
                     {
                         products.map((product) => (
                             <div key={product.id} className="col-6 col-md-4 col-lg-3">
-                                <NavLink to={`/product/${product.id}`}>
+                                <NavLink to={`/product/${product.id}`} >
                                     <div className="card h-100">
                                         <img src={product.image}
                                             alt={product.title}
